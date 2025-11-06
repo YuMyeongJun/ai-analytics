@@ -1,0 +1,2 @@
+# AI Analytics MCP Server
+
